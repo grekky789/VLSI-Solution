@@ -1,0 +1,110 @@
+{
+  "nodes": [
+    {
+      "id": "n1798606487924_03kv2",
+      "type": "INPUT",
+      "label": "R",
+      "state": {
+        "value": 0
+      }
+    },
+    {
+      "id": "n1798606487924_03kv3",
+      "type": "INPUT",
+      "label": "S",
+      "state": {
+        "value": 0
+      }
+    },
+    {
+      "id": "n1798606487924_03kv4",
+      "type": "OUTPUT",
+      "label": "Q",
+      "state": {}
+    },
+    {
+      "id": "n1798606487924_03kv5",
+      "type": "OUTPUT",
+      "label": "Qn",
+      "state": {}
+    },
+    {
+      "id": "n1798606673863_03kv6",
+      "type": "NOR",
+      "label": "NOR",
+      "state": {}
+    },
+    {
+      "id": "n1798606683943_03kv7",
+      "type": "NOR",
+      "label": "NOR2",
+      "state": {}
+    }
+  ],
+  "wires": [
+    {
+      "id": "w_n1798606487924_03kv2_out-0",
+      "value": null,
+      "source": {
+        "nodeId": "n1798606487924_03kv2",
+        "portId": "out-0"
+      },
+      "targets": [
+        {
+          "nodeId": "n1798606673863_03kv6",
+          "portId": "in-0"
+        }
+      ]
+    },
+    {
+      "id": "w_n1798606487924_03kv3_out-0",
+      "value": null,
+      "source": {
+        "nodeId": "n1798606487924_03kv3",
+        "portId": "out-0"
+      },
+      "targets": [
+        {
+          "nodeId": "n1798606683943_03kv7",
+          "portId": "in-1"
+        }
+      ]
+    },
+    {
+      "id": "w_n1798606673863_03kv6_out-0",
+      "value": null,
+      "source": {
+        "nodeId": "n1798606673863_03kv6",
+        "portId": "out-0"
+      },
+      "targets": [
+        {
+          "nodeId": "n1798606487924_03kv4",
+          "portId": "in-0"
+        },
+        {
+          "nodeId": "n1798606683943_03kv7",
+          "portId": "in-0"
+        }
+      ]
+    },
+    {
+      "id": "w_n1798606683943_03kv7_out-0",
+      "value": null,
+      "source": {
+        "nodeId": "n1798606683943_03kv7",
+        "portId": "out-0"
+      },
+      "targets": [
+        {
+          "nodeId": "n1798606487924_03kv5",
+          "portId": "in-0"
+        },
+        {
+          "nodeId": "n1798606673863_03kv6",
+          "portId": "in-1"
+        }
+      ]
+    }
+  ]
+}
